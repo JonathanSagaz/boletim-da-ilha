@@ -1,0 +1,599 @@
+{
+"armacao": {
+"area": "Sul",
+"core": [
+85,
+150
+],
+"exposure": 0.7,
+"facing": 100,
+"name": "Armação",
+"notes": "Canto sul protegido do vento sul pela ponta. Opção quando o swell de sul está grande e o resto fechando. v24 (16/11): a ponta segura menos do que parecia — com sul moderado a água fica crespa mesmo aqui (abrigo ×0,7, era ×0,45).",
+"offshore": 270,
+"order": 4,
+"shelter": {
+"factor": 0.7,
+"from": 150,
+"to": 230
+},
+"size": {
+"ideal": 1.05,
+"max": 2.1,
+"min": 0.45
+},
+"tide": "media",
+"version": 5,
+"window": [
+55,
+195
+],
+"goodWind": [
+[
+150,
+230
+]
+],
+"beginner": 1
+},
+"campeche": {
+"area": "Leste / Campeche",
+"core": [
+80,
+170
+],
+"exposure": 0.95,
+"facing": 95,
+"name": "Campeche",
+"notes": "Ilha do Campeche segura parte do swell de leste no canto norte. Terral de oeste/noroeste. Aguenta tamanho. v14 (03/11): leste entra (03/11: ~0,5 m na Lomba do Sabão). v15 (04/11): a Ilha do Campeche segura parte da ondulação de leste no Campeche central e na Lomba do Sabão (×0,8). v19 (06/11): tamanho ideal 0,6 m (como Joaquina/Mole); com sul-sudeste 0,5–0,75 m estava bom. v19 (06/11): leste-nordeste/nordeste é maral aqui. v21 (11/11): com ondulação só de leste fica quase flat (Ilha do Campeche segura); com componente de sudeste entra (~0,5 m em 11/11). islandShadow 50°–115° ×0,65. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°. v27 (17/11): norte moderado de manhã (até ~22 km/h) ainda dá condição razoável aqui (okWindMod 0,85). v31 (18/11): tamanho ideal 0,5 m (era 0,6) — 14/11 Jonathan surfou 0,25–0,5 m; com norte moderado entra na lista (Jonathan).",
+"offshore": 270,
+"order": 1,
+"shelter": null,
+"size": {
+"min": 0.25,
+"ideal": 0.5,
+"max": 1.88
+},
+"tide": "media",
+"version": 5,
+"window": [
+55,
+200
+],
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"islandShadow": {
+"from": 50,
+"to": 115,
+"factor": 0.65
+},
+"okWind": [
+[
+335,
+10
+]
+],
+"okWindMod": 0.85
+},
+"joaquina": {
+"name": "Joaquina",
+"area": "Leste",
+"order": 0.2,
+"facing": 105,
+"window": [
+45,
+200
+],
+"core": [
+75,
+165
+],
+"offshore": 285,
+"exposure": 0.95,
+"size": {
+"min": 0.3,
+"ideal": 0.6,
+"max": 1.65
+},
+"tide": "media",
+"shelter": null,
+"notes": "Muito exposta, pega bem sul e leste. Terral de oeste/noroeste. Estimativa inicial, calibrar. v15 (04/11): com leste 7 s de 0,5–0,6 m e vento norte fraco/moderado estava bom (Jonathan). v19 (06/11): leste-nordeste/nordeste é maral aqui. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°. v27 (17/11): norte moderado de manhã (até ~22 km/h) ainda dá condição razoável aqui (okWindMod 0,85).",
+"version": 5,
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"okWind": [
+[
+335,
+10
+]
+],
+"okWindMod": 0.85
+},
+"lagoinha-do-leste": {
+"area": "Sul",
+"core": [
+120,
+190
+],
+"exposure": 1,
+"facing": 130,
+"name": "Lagoinha do Leste",
+"notes": "Bem exposta a SE/S. Acesso por trilha, vale só quando está bom.",
+"offshore": 300,
+"order": 6,
+"shelter": null,
+"size": {
+"ideal": 0.98,
+"max": 1.88,
+"min": 0.38
+},
+"tide": "qualquer",
+"version": 5,
+"window": [
+80,
+220
+],
+"badWind": [
+[
+120,
+215
+]
+]
+},
+"matadeiro": {
+"area": "Sul",
+"core": [
+75,
+170
+],
+"exposure": 0.9,
+"facing": 110,
+"name": "Matadeiro",
+"notes": "Praia pequena entre costões. Vento sul fraco é terral aqui e funciona muito bem com ondulação de leste. Rende bem com ondas pequenas. Maré média é a melhor (na baixa fecha mais, mas ainda rola). Ondulação de sudeste bate no costão: só encaixa com energia (período longo + tamanho). v12 (30/10): rende com onda bem pequena — tamanho ideal 0,45 m (antes 0,6). v14 (03/11): sul-sudeste (~150°) também é terral/abrigado aqui. v15 (04/11): vento norte/nordeste não funciona (recebe bem sul e oeste). v30 (18/11): reforço do Jonathan — com vento norte o Matadeiro fica balançado/ruim, ainda mais moderado. v40 (14/12): norte-noroeste (320°–330°) também conta como norte aqui — badWind 320°–60° (o vento oscilava 324°–346° e a nota pulava de Bom pra Ruim hora a hora).",
+"offshore": 290,
+"order": 5,
+"shelter": {
+"factor": 0.65,
+"from": 170,
+"to": 225
+},
+"size": {
+"min": 0.25,
+"ideal": 0.45,
+"max": 1.3
+},
+"tide": "media",
+"version": 5,
+"window": [
+55,
+205
+],
+"goodWind": [
+[
+145,
+220
+]
+],
+"energyGate": {
+"from": 115,
+"to": 165,
+"minPower": 8,
+"floor": 0.35
+},
+"beginner": 2,
+"badWind": [
+[
+320,
+60
+]
+]
+},
+"morro-das-pedras": {
+"area": "Leste / Campeche",
+"core": [
+65,
+185
+],
+"exposure": 1.25,
+"facing": 120,
+"name": "Morro das Pedras",
+"notes": "Muito exposta, pega quase tudo de E a S. Vento sul fraco/moderado entra de lado e ainda dá pra surfar; sudeste estraga. Fecha fácil quando cresce. v14 (03/11): ondulação de leste também entra bem (03/11: leste 7 s deu ~0,7 m no Morro). v15 (04/11): com leste 7 s de 0,5–0,6 m e vento norte fraco/moderado estava bom (Jonathan). v19 (06/11): leste-nordeste/nordeste é maral aqui. v23 (12/11): leste/leste-nordeste chega maior aqui (11 e 12/11 ~1 m, bom). Miolo 65°–185°, exposição 1,25, tamanho ideal 0,9 m. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°. v27 (17/11): norte moderado de manhã (até ~22 km/h) ainda dá condição razoável aqui (okWindMod 0,85). v30 (18/11): vento norte (330°–10°) é BOM no Morro, mesmo moderado (Jonathan) — goodWind.",
+"offshore": 300,
+"order": 3,
+"shelter": null,
+"size": {
+"min": 0.35,
+"ideal": 0.9,
+"max": 1.7
+},
+"tide": "media",
+"version": 5,
+"window": [
+50,
+215
+],
+"badWind": [
+[
+100,
+165
+],
+[
+10,
+99
+]
+],
+"okWind": [
+[
+335,
+10
+]
+],
+"okWindMod": 0.85,
+"goodWind": [
+[
+330,
+10
+]
+]
+},
+"novo-campeche": {
+"name": "Novo Campeche",
+"area": "Leste / Campeche",
+"order": 0.4,
+"facing": 95,
+"window": [
+50,
+200
+],
+"core": [
+75,
+170
+],
+"offshore": 275,
+"exposure": 0.95,
+"size": {
+"min": 0.3,
+"ideal": 0.6,
+"max": 1.88
+},
+"tide": "media",
+"shelter": null,
+"notes": "Parte norte do Campeche. Terral de oeste/noroeste. Estimativa inicial, calibrar. v15 (04/11): com leste 7 s de 0,5–0,6 m e vento norte fraco/moderado estava bom (Jonathan). Fica ao norte da sombra da Ilha do Campeche. v19 (06/11): leste-nordeste/nordeste é maral aqui. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°.",
+"version": 5,
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"okWind": [
+[
+335,
+10
+]
+]
+},
+"pantano-do-sul": {
+"area": "Sul",
+"core": [
+150,
+210
+],
+"exposure": 0.6,
+"facing": 175,
+"name": "Pântano do Sul",
+"notes": "Virada pro sul: nordeste é terral. Precisa de swell de sul com tamanho para entrar.",
+"offshore": 10,
+"order": 7,
+"shelter": null,
+"size": {
+"ideal": 0.98,
+"max": 1.8,
+"min": 0.45
+},
+"tide": "media",
+"version": 5,
+"window": [
+115,
+245
+]
+},
+"praia-mole": {
+"name": "Praia Mole",
+"area": "Leste",
+"order": 0.1,
+"facing": 100,
+"window": [
+45,
+205
+],
+"core": [
+70,
+170
+],
+"offshore": 280,
+"exposure": 0.95,
+"size": {
+"min": 0.3,
+"ideal": 0.6,
+"max": 1.65
+},
+"tide": "media",
+"shelter": null,
+"notes": "Entre costões, pega leste e sul. Terral de oeste/noroeste. Estimativa inicial, calibrar. v15 (04/11): com leste 7 s de 0,5–0,6 m e vento norte fraco/moderado estava bom (Jonathan). v19 (06/11): leste-nordeste/nordeste é maral aqui. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°. v27 (17/11): norte moderado de manhã (até ~22 km/h) ainda dá condição razoável aqui (okWindMod 0,85).",
+"version": 5,
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"okWind": [
+[
+335,
+10
+]
+],
+"okWindMod": 0.85
+},
+"rio-tavares": {
+"name": "Rio Tavares",
+"area": "Leste / Campeche",
+"order": 0.3,
+"facing": 95,
+"window": [
+45,
+200
+],
+"core": [
+95,
+170
+],
+"offshore": 270,
+"exposure": 0.8,
+"size": {
+"min": 0.38,
+"ideal": 0.98,
+"max": 1.8
+},
+"tide": "media",
+"shelter": null,
+"notes": "Canto norte do Campeche, bancadas de areia. Terral de oeste. Estimativa inicial, calibrar. v19 (06/11): leste-nordeste/nordeste é maral aqui. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°.",
+"version": 5,
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"okWind": [
+[
+335,
+10
+]
+]
+},
+"riozinho": {
+"area": "Leste / Campeche",
+"core": [
+110,
+175
+],
+"exposure": 0.9,
+"facing": 100,
+"name": "Riozinho",
+"notes": "Bancadas de areia mudam bastante. Terral de oeste/noroeste. v19 (06/11): leste-nordeste/nordeste é maral aqui. v25 (17/11): norte-nordeste/nordeste não funciona, ainda mais moderado (17/11, NNE ~20°) — norte que não atrapalha só 335°–10°; nordeste ruim a partir de 10°.",
+"offshore": 280,
+"order": 2,
+"shelter": null,
+"size": {
+"ideal": 0.9,
+"max": 1.72,
+"min": 0.38
+},
+"tide": "media",
+"version": 5,
+"window": [
+65,
+205
+],
+"badWind": [
+[
+115,
+210
+],
+[
+10,
+114
+]
+],
+"okWind": [
+[
+335,
+10
+]
+]
+},
+"solidao": {
+"area": "Sul",
+"core": [
+140,
+200
+],
+"exposure": 0.9,
+"facing": 165,
+"name": "Solidão",
+"notes": "Pega bem swell de sul/sudeste. Vento norte/nordeste é terral.",
+"offshore": 350,
+"order": 8,
+"shelter": null,
+"size": {
+"ideal": 0.9,
+"max": 1.65,
+"min": 0.38
+},
+"tide": "media",
+"version": 5,
+"window": [
+105,
+235
+]
+},
+"ingleses": {
+"name": "Ingleses",
+"area": "Norte",
+"order": 9,
+"facing": 45,
+"window": [
+0,
+175
+],
+"core": [
+40,
+130
+],
+"offshore": 215,
+"exposure": 0.8,
+"size": {
+"min": 0.3,
+"ideal": 0.6,
+"max": 1.4
+},
+"tide": "media",
+"shelter": null,
+"goodWind": [
+[
+150,
+250
+]
+],
+"notes": "Virada pro nordeste: vento sul/sudoeste é terral. Funciona bem com ondulação de leste e vento sul. Swell de sul entra contornando, menor. v25 (17/11): norte-nordeste/nordeste é maral direto aqui — badWind 10°–100°.",
+"version": 5,
+"beginner": 1,
+"badWind": [
+[
+10,
+100
+]
+]
+},
+"barra-da-lagoa": {
+"name": "Barra da Lagoa",
+"area": "Leste / Norte",
+"order": 10,
+"facing": 80,
+"window": [
+25,
+185
+],
+"core": [
+60,
+140
+],
+"offshore": 255,
+"exposure": 0.85,
+"size": {
+"min": 0.3,
+"ideal": 0.6,
+"max": 1.4
+},
+"tide": "media",
+"shelter": {
+"from": 150,
+"to": 230,
+"factor": 0.5
+},
+"goodWind": [
+[
+160,
+225
+]
+],
+"notes": "Canto da Barra protegido do vento sul pelo costão. Funciona bem com ondulação de leste e vento sul. v22 (11/11): vento norte/nordeste não funciona aqui (Jonathan). v40 (14/12): norte-noroeste (320°–330°) também conta como norte aqui — badWind 320°–60° (o vento oscilava 324°–346° e a nota pulava de Bom pra Ruim hora a hora).",
+"version": 5,
+"beginner": 2,
+"badWind": [
+[
+320,
+60
+]
+]
+},
+"acores": {
+"name": "Açores",
+"area": "Sul",
+"order": 7.5,
+"facing": 165,
+"window": [
+110,
+240
+],
+"core": [
+140,
+205
+],
+"offshore": 345,
+"exposure": 0.9,
+"size": {
+"min": 0.35,
+"ideal": 0.8,
+"max": 1.6
+},
+"tide": "media",
+"shelter": null,
+"version": 1,
+"notes": "v37 (08/12): incluída a pedido do Jonathan. Praia do sul entre o Pântano do Sul e a Solidão, virada pro sul-sudeste. Nordeste é terral aqui (Guia dos ventos: Nordeste → Açores). Com ondulação de sul-sudeste e nordeste: razoável a bom (Jonathan, 08/12)."
+},
+"naufragados": {
+"name": "Naufragados",
+"area": "Sul",
+"order": 8.5,
+"facing": 190,
+"window": [
+120,
+250
+],
+"core": [
+150,
+215
+],
+"offshore": 10,
+"exposure": 1.2,
+"size": {
+"min": 0.4,
+"ideal": 0.9,
+"max": 1.8
+},
+"tide": "media",
+"shelter": null,
+"version": 1,
+"notes": "v37 (08/12): incluída a pedido do Jonathan. Ponta sul da ilha (acesso por trilha), virada pro sul, muito exposta ao swell de sul. Nordeste é terral. Com ondulação de sul-sudeste e nordeste: bom (Jonathan, 08/12)."
+}
+}

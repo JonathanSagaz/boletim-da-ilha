@@ -1,0 +1,229 @@
+<!doctype html><html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@500;600;700;800&family=Barlow:wght@400;500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{--ink:#EAF2F2;--muted:#9DB4BA;--line:rgba(255,255,255,.12);--card:rgba(255,255,255,.06);--accent:#F07A42;--sea:#58A9C6;
+ --s0:#E04848;--s1:#F0873A;--s2:#F2C12E;--s3:#6CC04A;--s4:#159A55;
+ --fd:"Barlow Condensed",sans-serif;--fb:"Barlow",sans-serif}
+*{box-sizing:border-box;margin:0}
+body{background:#061017;font-family:var(--fb);color:var(--ink)}
+.slide{width:1080px;height:1350px;position:relative;overflow:hidden;padding:60px 72px;
+ background:radial-gradient(120% 70% at 85% 0%, #14506A 0%, rgba(20,80,106,0) 60%),linear-gradient(180deg,#0B2C3C 0%,#071C27 100%)}
+.waves{position:absolute;left:0;right:0;bottom:0;height:200px;opacity:.08}
+.head{display:flex;align-items:center;justify-content:space-between}
+.brand{display:flex;align-items:center;gap:18px}
+.brand svg,.brand img{width:96px;height:96px}
+.brand .n{font:800 40px/1 var(--fd);letter-spacing:.04em}
+.brand .s{font:600 20px/1.2 var(--fd);letter-spacing:.18em;color:var(--accent);text-transform:uppercase;margin-top:4px}
+.date{text-align:right}
+.date .d{font:800 62px/0.9 var(--fd)}
+.date .w{font:600 24px var(--fd);letter-spacing:.16em;color:var(--muted);text-transform:uppercase}
+.date .hd{font:600 20px var(--fd);letter-spacing:.06em;color:var(--muted)}
+.eyebrow{font:700 22px var(--fd);letter-spacing:.2em;text-transform:uppercase;color:var(--accent)}
+.k{font:700 20px var(--fd);letter-spacing:.18em;text-transform:uppercase;color:var(--muted)}
+.hero{margin-top:40px}
+.hero h1{font:800 140px/0.95 var(--fd);margin-top:4px}
+.tiles{margin-top:30px;display:grid;grid-template-columns:1fr 1fr 1.25fr;gap:16px}
+.tile{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px 24px}
+.tile .k{font-size:22px}
+.tile .big{font:700 54px/1 var(--fd);margin-top:12px}
+.tile .big small{font-size:30px;font-weight:600}
+.tile .sub{font:500 22px/1.3 var(--fb);color:var(--muted);margin-top:8px}
+.big.dir{display:flex;align-items:center;gap:10px;font-size:46px}
+.pa{display:inline-flex;width:44px;height:44px;flex:none;color:var(--accent)}
+.pa svg{width:100%;height:100%}
+.tl{font:500 34px/1.35 var(--fb);margin-top:12px}
+.tl b{font-weight:700}
+.pers{display:grid;grid-template-columns:1fr 1fr;gap:16px;margin-top:20px}
+.per{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:22px 24px}
+.ph{display:flex;justify-content:space-between;align-items:flex-start}
+.pn{font:800 44px/1 var(--fd);text-transform:uppercase}
+.pt{font:500 22px var(--fb);color:var(--muted);margin-top:4px}
+.pill{font:800 26px/1 var(--fd);text-transform:uppercase;letter-spacing:.06em;padding:10px 18px;border-radius:30px;text-align:center}
+.pill .pl{display:block;font:700 15px/1 var(--fd);letter-spacing:.16em;opacity:.8;margin-bottom:3px;text-align:center}
+.pk{font:700 20px var(--fd);letter-spacing:.18em;text-transform:uppercase;color:var(--muted);margin-top:22px}
+.pw{display:flex;align-items:center;gap:12px;font:700 46px/1 var(--fd);margin-top:8px;flex-wrap:nowrap}
+.pw .aft{display:block;font:500 .55em/1.3 var(--fb);color:var(--muted);margin-top:4px}
+.pw .vir{font:500 .6em var(--fb);color:var(--muted)}
+.ps{font:500 24px var(--fb);color:var(--muted);margin-top:8px}
+.lvrow{margin-top:6px}
+.lv{font:700 28px var(--fd);text-transform:uppercase;letter-spacing:.06em;color:var(--ink)}
+.lv.bad{color:#FF9A6B}
+.picks{margin-top:40px}
+.chips{display:grid;grid-template-columns:1fr 1fr 1fr;gap:10px;margin-top:14px}
+.chip{display:flex;align-items:center;gap:12px;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:8px 12px 8px 8px}
+.chip .n{display:inline-flex;align-items:center;justify-content:center;width:58px;height:58px;border-radius:12px;flex:none;font:800 27px/1 var(--fd)}
+.cn{font:700 27px/1 var(--fd);text-transform:uppercase}
+.cw{font:500 19px var(--fb);color:var(--muted);margin-top:5px;display:flex;align-items:center;gap:7px}
+.cw i{display:inline-block;width:12px;height:12px;border-radius:50%}
+.picks.lrnp{margin-top:22px}.lbox{margin-top:12px;display:flex;align-items:baseline;gap:14px;flex-wrap:wrap;background:var(--card);border:1px solid var(--line);border-radius:16px;padding:14px 18px}.lnames{font:700 30px/1 var(--fd);text-transform:uppercase}.lsub{font:500 20px var(--fb);color:var(--muted)}.picks.lrnp .k{color:#7FD0F0}
+.lrn{display:inline-block;margin-top:7px;font:700 15px/1 var(--fd);letter-spacing:.1em;text-transform:uppercase;color:#0B2C3C;background:#7FD0F0;padding:5px 9px;border-radius:20px}
+.none{font:600 26px var(--fb);color:var(--ink);background:var(--card);border:1px solid var(--line);border-radius:14px;padding:14px 18px;grid-column:1/-1}
+.b{width:72px;height:72px;border-radius:13px;display:flex;flex-direction:column;align-items:center;justify-content:center;color:#fff;flex:none}
+.b .v{font:800 36px/1 var(--fd)}
+.b .l{font:700 12px var(--fd);letter-spacing:.1em;text-transform:uppercase}
+.foot{position:absolute;left:72px;right:72px;bottom:40px;display:flex;justify-content:space-between;font:500 18px var(--fb);color:var(--muted)}
+.foot .next{font:700 22px var(--fd);letter-spacing:.14em;text-transform:uppercase;color:var(--ink)}
+.title2{margin-top:24px;display:flex;align-items:baseline;justify-content:space-between}
+.title2 h2{font:800 68px/1 var(--fd);text-transform:uppercase}
+.title2 .sub{font:500 24px var(--fb);color:var(--muted)}
+.list{margin-top:14px;display:flex;flex-direction:column;gap:5px}
+.row{display:grid;grid-template-columns:50px 1fr auto;gap:16px;align-items:center;background:var(--card);border:1px solid var(--line);border-radius:12px;padding:4px 20px 4px 4px}
+.row .b{width:50px;height:50px;border-radius:9px}
+.row .b .v{font-size:27px}
+.row .b .l{font-size:10px}
+.row .nm{font:700 27px/1 var(--fd);text-transform:uppercase}
+.row .ds{font:500 17px/1.2 var(--fb);color:var(--muted);margin-top:3px}
+.row .win{text-align:right;font:700 25px/1 var(--fd)}
+.row .win small{display:block;font:500 15px var(--fb);color:var(--muted);margin-top:4px}
+.slide.photo{--card:rgba(6,24,36,.66);--line:rgba(255,255,255,.16)}
+.slide.photo .tile,.slide.photo .per,.slide.photo .chip,.slide.photo .row{backdrop-filter:blur(6px);-webkit-backdrop-filter:blur(6px)}
+.slide.photo .waves{display:none}
+.slide.photo .hero h1,.slide.photo .brand .n,.slide.photo .date .d{text-shadow:0 2px 14px rgba(0,0,0,.45)}
+.slide.photo .eyebrow,.slide.photo .brand .s{color:#FFB48C;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.slide.photo .date .w,.slide.photo .title2 .sub{color:#DCE8EA;text-shadow:0 1px 3px rgba(0,0,0,.7)}
+.chip .cb{flex:1;min-width:0}.tag{display:inline-block;margin-top:9px;font:800 19px/1 var(--fd);letter-spacing:.1em;text-transform:uppercase;padding:6px 12px 5px;border-radius:20px}.chip .cb .cw{margin-top:8px}.tw{text-transform:none;margin-left:10px;font:700 22px/1 var(--fd);color:#7FD0F0;letter-spacing:.04em}
+</style></head><body>
+<div id="s1" class="slide"></div>
+<div id="s2" class="slide"></div>
+<script>/*MODEL*/</script>
+<script>
+const DATA = /*DATA*/;
+const {fc, spots, weights, day, tideEx, tideSeries, logo, bgs} = DATA; let bg = DATA.bg;
+const W = {...DEFAULT_W, ...(weights||{})};
+const col = s => `var(${label(s)[2]});color:${label(s)[2]==="--s2"?"#1C1A10":"#fff"}`;
+const avg = a => a.length ? a.reduce((x,y)=>x+y,0)/a.length : NaN;
+const kmh = kn => kn * KMH;
+const cap = t => t.charAt(0).toUpperCase() + t.slice(1);
+const DIAS = ["Domingo","Segunda","Terça","Quarta","Quinta","Sexta","Sábado"];
+const MES = ["jan","fev","mar","abr","mai","jun","jul","ago","set","out","nov","dez"];
+const D = new Date(day + "T12:00:00Z");
+const NOMES = {N:"norte",NNE:"norte-nordeste",NE:"nordeste",ENE:"leste-nordeste",L:"leste",ESE:"leste-sudeste",SE:"sudeste",SSE:"sul-sudeste",S:"sul",SSO:"sul-sudoeste",SO:"sudoeste",OSO:"oeste-sudoeste",O:"oeste",ONO:"oeste-noroeste",NO:"noroeste",NNO:"norte-noroeste"};
+const hm = x => { let h = Math.floor(x), m = Math.round((x-h)*60); if (m===60){h++;m=0;} return `${String(h%24).padStart(2,"0")}h${String(m).padStart(2,"0")}`; };
+const LOGO = logo ? `<img src="${logo}">` :
+ `<svg viewBox="0 0 80 80"><circle cx="40" cy="40" r="38" fill="#F07A42"/><circle cx="40" cy="40" r="33" fill="#0B2C3C"/>
+  <circle cx="40" cy="44" r="12" fill="#F7B44A"/><path d="M9 50c8-6 15-6 22 0s14 6 22 0 13-5 18-1v14H9z" fill="#58A9C6"/>
+  <path d="M9 58c8-5 15-5 22 0s14 5 22 0 13-4 18-1v8H9z" fill="#1F6F8B"/></svg>`;
+const HEAD = `<div class="head"><div class="brand">${LOGO}<div><div class="n">BOLETIM DA ILHA</div><div class="s">Surf report · Florianópolis</div></div></div>
+ <div class="date"><div class="w">${DIAS[D.getUTCDay()]}</div><div class="d">${String(D.getUTCDate()).padStart(2,"0")} ${MES[D.getUTCMonth()].toUpperCase()}</div><div class="hd">@boletimdailha</div></div></div>`; // v38: dia da semana em destaque + @ da conta
+const WAVES = `<svg class="waves" viewBox="0 0 1080 200" preserveAspectRatio="none">${[0,1,2,3].map(k=>`<path d="M0 ${50+k*44} C 180 ${20+k*44}, 360 ${80+k*44}, 540 ${50+k*44} S 900 ${20+k*44}, 1080 ${50+k*44}" stroke="#fff" stroke-width="3" fill="none"/>`).join("")}</svg>`;
+
+const res = Object.entries(spots).map(([id,v])=>({id,...v})).map(sp => ({sp, ...spotDay(fc, sp, day, W)})).filter(r=>r.best);
+// v37: SCORE_OVR = ajuste manual da nota de um pico pelo Jonathan (ex.: {"campeche":3.6}) — só pro story daquele dia
+if (typeof SCORE_OVR !== "undefined") res.forEach(r => { const o = SCORE_OVR[r.sp.id]; if (o != null) r.best = Array.isArray(o) ? {...r.best, avg:o[0], from:o[1], to:o[2]} : {...r.best, avg:o}; }); // v41: [nota, das, até] também ajusta a janela
+res.sort((a,b)=>b.best.avg-a.best.avg);
+const top3 = res.slice(0,3);
+const good = res.filter(r => Math.round(r.best.avg*10)/10 >= 5); // v29: lista principal = só "Bom" (≥ 5)
+// v27 (17/11): dia fraco mostra até 4 opções ≥ 4 (era só a melhor) · v26: sem praia ≥ 4, mostra até 2 opções Regulares (≥ 3) — evita "Melhor horário" junto com "Mar sem condições"
+const fallback = res.filter(r => r.best.avg >= 3.5).slice(0,4); // v28: dia fraco = até 4 "Razoável" (≥ 3,5)
+// v12 (30/10): "bom pra aprender" — pico marcado como bom pra iniciante, ondas pequenas na beira (0,25–0,75 m) e vento terral/fraco ou abrigado
+const learnOK = r => { const m = r.best.mid, we = m.we; return !!r.sp.beginner && m.H >= 0.2 && m.H <= 0.75 && m.p < 10 /* v35: swell longo (≥ 10 s) tem série forte — não é pra iniciante */ && we.eff <= 12 &&  /* v30: iniciante só com vento fraco (era 22) */ (we.kind === "terral" || we.kind === "calmo" || we.sheltered); };
+const learn = res.filter(r => learnOK(r) && r.best.avg >= 3).slice(0,1);
+// v20 (06/11): "Bom pra aprender" vira seção própria (até 2 praias), em qualquer dia
+// v29 (18/11): poucas "Bom" → completa a lista com "Razoável" (≥ 4) até 4 praias
+
+const HOURS = []; for (let h=5; h<=18; h++) HOURS.push(h);
+const idxOf = h => fc.t.indexOf(`${day}T${String(h).padStart(2,"0")}:00`);
+const general = HOURS.map(h => {
+  const sc = top3.map(r => (r.hrs.find(x=>hourOf(x.t)===h)||{}).score).filter(x=>x!=null);
+  const top = top3.map(r => r.hrs.find(x=>hourOf(x.t)===h)).filter(Boolean).sort((a,b)=>b.score-a.score)[0];
+  const all = res.map(r => (r.hrs.find(x=>hourOf(x.t)===h)||{}).score).filter(x=>x!=null); // v29: melhor praia da hora entre TODAS (não só as 3 melhores do dia)
+  return {h, score: avg(sc), best: all.length ? Math.max(...all) : NaN, w: windAt(fc, idxOf(h)), bk: top ? top.we.kind : null};
+});
+// v10: melhor horário = em torno do pico da MELHOR praia de cada hora, corte = pico − 1,0
+let pk = general.reduce((bi,g,j,a)=> g.best > a[bi].best ? j : bi, 0);
+const thr = Math.max(general[pk].best - 0.5, 4); // v14 (03/11): corte −0,5 (era −1,0) — dia em que só um pico segura o dia todo esticava pra 5h–19h
+let ga = pk, gb = pk;
+while (ga > 0 && general[ga-1].best >= thr) ga--;
+while (gb < general.length-1 && general[gb+1].best >= thr) gb++;
+const gFrom = general[ga].h, gTo = general[gb].h + 1;
+const learnList = res.filter(r => learnOK(r) && Math.round(r.best.avg*10)/10 >= 3.5 && !(r.best.from >= gTo || r.best.to <= gFrom)) /* v31: só se funcionar no Melhor horário (Barra 16h–19h com sul num dia de norte confundia) */.sort((a,b) => (b.sp.beginner - a.sp.beginner) || (b.best.avg - a.best.avg)).slice(0,2);
+// v30 (18/11): o complemento "Razoável" só entra se funcionar no Melhor horário (Matadeiro 15h–19h num dia de norte confundia)
+const inHero = r => !(r.best.from >= gTo || r.best.to <= gFrom);
+const recs0 = good.length ? good.concat(good.length < 4 ? res.filter(r => r.best.avg >= 3.5 && r.best.avg < 5 && inHero(r)) /* v31: qualquer Razoável (≥ 3,5), era ≥ 4 */ : []) : fallback;
+const MANUAL = typeof HERO_TXT !== "undefined"; // v41: story ajustado à mão pelo Jonathan (2 janelas): até 6 cards, sem cortar ímpar, todos com horário, sem "Bom pra aprender"
+const recs = MANUAL ? recs0.slice(0,6) : (r => r.length > 2 && r.length % 2 ? r.slice(0,-1) : r)(recs0.slice(0, learnList.length ? 4 : 6)); // v31: número par de cards (corta o último Razoável se sobrar 1) // v17: ordem pela nota // v10: só praias boas (≥ 5,5); dia fraco mostra no máximo a melhor opção, se for ao menos Surfável
+const recTitle = good.length ? "Melhores praias" : recs.length > 1 ? "Dia fraco · melhores opções" : recs.length ? "Dia fraco · melhor opção" : learnList.length ? "" : "Melhores praias";
+const inWin = h => h >= gFrom && h < gTo;
+
+const Hs = top3.flatMap(r => r.hrs.filter(x=>inWin(hourOf(x.t))).map(x=>x.H));
+const r1 = x => Math.round(x*10)/10;
+const hLo = r1(Math.min(...Hs)), hHi = r1(Math.max(...Hs));
+const sizeTxt = hLo === hHi ? fmt(hLo) : `${fmt(hLo)}–${fmt(hHi)}`;
+// v13 (01/11): foto de fundo combina com o tamanho do mar (maior altura prevista na melhor janela)
+// v38 (09/12): troca de foto todo dia (dias seguidos nunca repetem) — mar até 1 m usa pequeno+médio, acima usa médio+grande
+if (bgs){ const list = (hHi <= 1.0 ? [...(bgs.pequeno||[]), ...(bgs.medio||[])] : [...(bgs.medio||[]), ...(bgs.grande||[])]);
+  const pool = list.length ? list : Object.values(bgs).flat();
+  const ord = Math.floor(Date.parse(day + "T12:00:00Z") / 864e5); bg = pool[(ord * 11) % pool.length]; } // v39: 4 variações por foto (original, espelhada, 2 recortes) intercaladas — dias seguidos sempre com foto-base diferente
+let sd=[], sw=[], sp_=[];
+for (const g of general.filter(g=>inWin(g.h))){ const i = idxOf(g.h);
+  for (const mm of Object.keys(MODELS)){ const c = components(fc, mm, i).filter(c=>c.k!=="ww").sort((a,b)=>b.h-a.h)[0]; if (c){ sd.push(c.d); sw.push(c.h*c.h); sp_.push(c.p); } } }
+const swDir = circMean(sd, sw), swP = avg(sp_), swName = NOMES[compass(swDir)];
+const wPart = (h0,h1) => { const ws = general.filter(g=>g.h>=h0&&g.h<=h1&&g.w).map(g=>g.w);
+  const third = Math.max(1, Math.floor(ws.length/3));
+  const d0 = circMean(ws.slice(0,third).map(w=>w.d), ws.slice(0,third).map(w=>w.s+0.1)), d1 = circMean(ws.slice(-third).map(w=>w.d), ws.slice(-third).map(w=>w.s+0.1));
+  const s0 = kmh(avg(ws.slice(0,third).map(w=>w.s))), s1 = kmh(avg(ws.slice(-third).map(w=>w.s)));
+  const lbHrs = general.filter(g=>g.h>=h0&&g.h<=Math.min(h1,11)&&g.w); let lbEnd = h0 - 1; for (const g of lbHrs){ if ((g.h <= 9 && kmh(g.w.s) < 6) || g.bk === "terral") lbEnd = g.h; else break; } // v19: terral = brisa da manhã OU terral na melhor praia da hora
+  const lbW = lbHrs.filter(g=>g.h<=lbEnd).map(g=>g.w); const lbS = lbW.length ? kmh(avg(lbW.map(w=>w.s))) : null, lbG = lbW.length ? kmh(Math.max(...lbW.map(w=>w.g||0))) : null;
+  return {h0, lbEnd, lbS, lbG, s: kmh(avg(ws.map(w=>w.s))), g: kmh(Math.max(...ws.map(w=>w.g||0))), d: circMean(ws.map(w=>w.d), ws.map(w=>w.s)), d0, d1, s0, s1,
+          turns: adiff(d0, d1) >= 25 && compass(d0) !== compass(d1)}; };
+const CALM_KMH = 3;
+const windTxt = w => {
+  const c0 = w.s0 < CALM_KMH, c1 = w.s1 < CALM_KMH;
+  // v13: de manhã cedo, vento fraco (< 6 km/h) costuma ser brisa terral local, que os modelos não pegam
+  const lb0 = w.h0 <= 5 && w.lbEnd >= w.h0;
+  // v20 (09/11): card de vento mostra só a direção (quadrante); terral/lateral/maral fica nos cards das praias
+  if (c0 && c1) return {arrow:null, txt:"Fraco e variável"};
+  if (c0) return {arrow:w.d1, txt:`Variável <span class="vir">depois</span> ${NOMES[compass(w.d1)]}`};
+  if (c1) return {arrow:w.d0, txt:`${cap(NOMES[compass(w.d0)])} <span class="vir">depois</span> variável`};
+  if (w.turns) return {arrow:w.d0, txt:`${cap(NOMES[compass(w.d0)])} <span class="vir">virando</span> ${NOMES[compass(w.d1)]}`};
+  return {arrow:w.d, txt:cap(NOMES[compass(w.d)])};
+};
+
+const CHIP = r => { const we = r.best.mid.we;
+   return `<div class="chip"><div class="cb"><div class="cn">${r.sp.name}</div><span class="tag" style="background:${col(r.best.avg)}">${label(r.best.avg)[1]}</span>${(MANUAL || r.best.from >= gTo || r.best.to <= gFrom) ? `<span class="tw">${r.best.from}h–${r.best.to}h</span>` : ""}
+     <div class="cw"><i style="background:${we.ok ? KIND_COL.terral : (KIND_COL[we.kind]||"#9DB4BA")}"></i>${we.kind==="calmo" ? "vento fraco e variável" : `vento ${we.kind} ${we.level}`}</div></div></div>`; };
+// ---------- slide 1 ----------
+const per = (h0, h1, nome) => { const gs = general.filter(g => g.h >= h0 && g.h <= h1);
+  return {nome, h0, h1, sc: avg(gs.map(g => g.best).filter(x=>!isNaN(x)).sort((a,b)=>b-a).slice(0,3)), w: wPart(h0, h1)}; }; // v29: selo do período = média das 3 melhores horas (melhor praia de cada hora); era média das 3 melhores praias no período todo
+const P = [per(5, 11, "Manhã"), per(12, 18, "Tarde")];
+const bigArrow = from => `<svg viewBox="0 0 24 24" style="transform:rotate(${norm(from+180)}deg)"><path d="M12 2l7 9h-4.5v11h-5V11H5z" fill="currentColor"/></svg>`;
+const tideLines = (() => { const inside = tideEx.filter(e=>e[1]>=5&&e[1]<=19);
+  if (inside.length) return inside.map(e=>`<div>${e[0]} <b>${hm(e[1])}</b></div>`).join("");
+  const nx = tideEx.find(e=>e[1]>19); return nx ? `<div>${nx[0]} <b>${hm(nx[1])}</b></div>` : "–"; })();
+const lvl = (s, g) => { const e = Math.max(s, 0.45*g); return e < 10 ? "fraco" : e <= 25 ? (s < 10 ? "fraco a moderado" : "moderado") : "forte"; }; // v16: médio fraco com rajadas → "fraco a moderado"
+const KIND_COL = {terral:"#6CC04A", calmo:"#6CC04A", lateral:"#F2C12E", maral:"#FF7A6B"};
+const perCard = p => { const L = label(p.sc); const wt = windTxt(p.w);
+  const wS = wt.lb ? p.w.lbS : p.w.s, wG = wt.lb ? p.w.lbG : p.w.g; // v14: no terral da manhã, mostra o vento das horas de terral
+  const lv = wt.lb ? "fraco" : lvl(p.w.s, p.w.g); const strong = lv === "forte"; const n = wt.txt.replace(/<[^>]+>/g,"").length; const fs = n > 30 ? 26 : n > 22 ? 36 : 46;
+  return `<div class="per"><div class="ph"><div><div class="pn">${p.nome}</div><div class="pt">${p.h0}h às ${p.h1+1}h</div></div>
+     <div class="pill" style="background:${col(p.sc)}"><span class="pl">surf</span>${L[1]}</div></div>
+    <div class="pk">Vento</div>
+    <div class="pw" style="font-size:${fs}px">${wt.arrow!=null?`<span class="pa">${bigArrow(wt.arrow)}</span>`:""}<span>${wt.txt}${wt.after ? `<span class="aft">${wt.after}</span>` : ""}</span></div>
+    ${(p.w.s0 < CALM_KMH && p.w.s1 < CALM_KMH) ? "" : `<div class="lvrow"><span class="lv ${strong?"bad":""}">vento ${lv}</span></div>`}
+    <div class="ps">${Math.round(wS)} km/h · rajadas até ${Math.max(5, Math.round(wG/5)*5)} km/h</div></div>`; };
+document.getElementById("s1").innerHTML = HEAD + `
+ <div class="hero">${(recs.length || learnList.length) ? `<div class="eyebrow">Melhor horário para surfar</div><h1${typeof HERO_TXT !== "undefined" ? ' style="font-size:118px"' : ""}>${typeof HERO_TXT !== "undefined" ? HERO_TXT : `${gFrom}h às ${gTo}h`}</h1>` : `<div class="eyebrow">Condição do dia</div><h1>${hHi >= 0.5 && P.every(p => p.w.s > 15) ? "Vento forte" : "Mar fraco"}</h1>`}</div>
+ <div class="tiles">
+  <div class="tile"><div class="k">Ondas</div><div class="big">${sizeTxt} <small>m</small></div></div>
+  <div class="tile"><div class="k">Ondulação</div><div class="big dir"><span class="pa">${bigArrow(swDir)}</span>${cap(swName)}</div><div class="sub">período de ${fmt(swP,0)} segundos</div></div>
+  <div class="tile"><div class="k">Maré</div><div class="tl">${tideLines}</div></div>
+ </div>
+ <div class="pers">${P.map(perCard).join("")}</div>
+ ${(recTitle || recs.length) ? `<div class="picks"><div class="k">${recTitle}</div><div class="chips">${recs.map(CHIP).join("") || `<div class="none">Mar sem condições boas em nenhuma praia</div>`}</div></div>` : ""}
+ ${learnList.length && !MANUAL ? `<div class="picks lrnp"><div class="k">Bom pra aprender</div><div class="lbox"><span class="lnames">${learnList.map(r=>r.sp.name + ((r.best.from >= gTo || r.best.to <= gFrom) ? ` <span class="tw">${r.best.from}h–${r.best.to}h</span>` : "")).join(" · ")}</span><span class="lsub">onda pequena e vento terral</span></div></div>` : ""}
+ <div class="foot"><span>Atualizado ${fc.updatedAt.slice(8,10)}/${fc.updatedAt.slice(5,7)} às ${fc.updatedAt.slice(11,16)}</span><span class="next">Todos os picos →</span></div>` + WAVES;
+
+// ---------- slide 2 ----------
+document.getElementById("s2").innerHTML = HEAD + `
+ <div class="title2"><h2>Pico a pico</h2><span class="sub">nota 0–10 na melhor janela</span></div>
+ <div class="list">${res.map(r => { const mm = r.best.mid, l = label(r.best.avg);
+   return `<div class="row"><div class="b" style="background:${col(r.best.avg)}"><div class="v">${fmt(r.best.avg)}</div><div class="l">${l[1]}</div></div>
+    <div><div class="nm">${r.sp.name}</div><div class="ds">~${fmt(mm.H)} m · ${fmt(mm.p,0)} s · ${mm.we.kind==="calmo" ? "vento fraco e variável" : "vento "+mm.we.kind}${mm.we.kind!=="calmo" && mm.we.sheltered?" (protegido)":""}</div></div>
+    <div class="win">${r.best.from}h–${r.best.to}h<small>maré ${mm.tide?mm.tide.trend:"–"}</small></div></div>`; }).join("")}</div>
+ <div class="foot"><span>Tamanho estimado na praia, já considerando a geografia de cada pico</span><span>Vento em km/h</span></div>` + WAVES;
+if (bg) document.querySelectorAll('.slide').forEach((el, k) => {
+  el.classList.add('photo');
+  el.style.background = `linear-gradient(180deg, rgba(4,18,28,.30) 0%, rgba(4,18,28,.38) 22%, rgba(4,18,28,.70) 45%, rgba(4,16,24,.86) 100%), url(${bg}) ${k ? '30%' : '62%'} 20% / cover no-repeat`;
+});
+window.__done = true;
+</script></body></html>

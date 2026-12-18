@@ -1,0 +1,1 @@
+{"area": "Sul", "core": [120, 190], "exposure": 1, "facing": 130, "name": "Lagoinha do Leste", "notes": "Bem exposta a SE/S. Acesso por trilha, vale só quando está bom.", "offshore": 300, "order": 6, "shelter": null, "size": {"ideal": 0.98, "max": 1.88, "min": 0.38}, "tide": "qualquer", "version": 5, "window": [80, 220], "badWind": [[120, 215]]}
